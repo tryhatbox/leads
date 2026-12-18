@@ -10,6 +10,8 @@ Tell your AI agent (Claude Code, Codex, Cursor, OpenClaw):
 setup tryhatbox/leads
 ```
 
+Type it with the slash: `setup tryhatbox leads` (no slash) doesn't work. The web address works too:
+`set up hatbox - tryhatbox.com/leads`.
 It asks for your email, connects Lead Finder and tells you what to type first. You don't type any commands.
 Free to start: 100 credits, no card.
 
@@ -23,6 +25,7 @@ Claude Code plugin: `/plugin marketplace add tryhatbox/leads`, then `/plugin ins
 - "I need clients. Find me 5 plumbers in Miami I could pitch today, with their phone numbers, websites and Google ratings."
 - "Which roofers in Dallas have no website or a weak rating? Those are my easiest sales. Give me 20 with phone numbers."
 - "Get me the owner's email for the top 3 of those businesses and check the emails are real, so I can reach out today."
+- Email marketing agencies: "Find 20 DTC brands spending on Facebook ads right now whose emails look weak, so I can pitch them a retainer."
 
 ## How it works
 

@@ -12,6 +12,7 @@ means a free account (one email) and adding the human's private connector link t
 
 A human who says "setup tryhatbox/leads", "setup github.com/tryhatbox/leads", "set up hatbox lead finder" or "set me up"
 in this folder wants these steps. Other projects named hatbox (e.g. hatbox.health) are unrelated.
+The install line is "setup tryhatbox/leads" (with the slash) or the URL form "set up hatbox - tryhatbox.com/leads". Without the slash ("setup tryhatbox leads") Claude Code can't find it.
 
 ## Setup (about a minute)
 1. Ask for the email for their free account, the only thing needed. One short question, e.g.:
@@ -40,6 +41,8 @@ in this folder wants these steps. Other projects named hatbox (e.g. hatbox.healt
 5. Their first job, once the Hatbox tools are there: "I need clients. Find me 5 plumbers in Miami I could pitch today, with their phone numbers, websites and Google ratings."
    First call: run_tool("hatbox.google.serp.maps", {"q": "plumbers in Miami"}) (about 1 credit). Show the result as a short table.
    Next things Lead Finder can do for them: "Which roofers in Dallas have no website or a weak rating? Those are my easiest sales. Give me 20 with phone numbers." / "Get me the owner's email for the top 3 of those businesses and check the emails are real, so I can reach out today."
+   Not the default business above? Same setup, their own words and first call:
+   - email marketing agencies (they sell retainers to brands that spend on ads): "Find 20 DTC brands spending on Facebook ads right now whose emails look weak, so I can pitch them a retainer." First call: run_tool("hatbox.meta-ads.library.search", {"q": "protein powder", "country": "US"}).
 
 ## What Lead Finder does
 Get a list of local businesses you can pitch today: names, phone numbers, websites and Google ratings, straight from Google Maps. Then the owner's email, checked so it won't bounce.

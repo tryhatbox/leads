@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-leads",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-leads",
+      "source": "./",
+      "description": "Get a list of local businesses you can pitch today: names, phone numbers, websites and Google ratings, straight from Google Maps. Say \"set up hatbox lead finder\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Lead Finder by tryhatbox.com: Get a list of local businesses you can pitch today: names, phone numbers, websites and Google ratings, straight from Google Maps. Say \"set up hatbox lead finder\" after installing."
+  }
+}

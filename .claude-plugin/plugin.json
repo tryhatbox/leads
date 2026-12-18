@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-leads",
+  "version": "1.0.0",
+  "description": "Get a list of local businesses you can pitch today: names, phone numbers, websites and Google ratings, straight from Google Maps. Say \"set up hatbox lead finder\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/leads",
+  "repository": "https://github.com/tryhatbox/leads",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "lead-generation"
+  ]
+}
